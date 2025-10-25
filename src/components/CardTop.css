@@ -1,0 +1,48 @@
+.cardTop-wrapper {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  z-index: 99;
+}
+
+.cardTop-main {
+  display: flex;
+  position: relative;
+}
+
+
+.food-image {
+  height: 13em;
+  width: 100%;
+  max-width: 19em;
+  border-radius: 10px;
+  filter: brightness(80%);
+}
+
+.cardTop-foodlabel {
+  margin-left: 4px;
+  font-size: 32px;
+  font-weight: bolder;
+  color: white;
+  position: absolute;
+  bottom: 0;
+}
+
+.cardTop-navbutton {
+  height: 32px;
+  width: 32px;
+  align-self: center;
+  background-color: #ECA869;
+  padding: 4px;
+  border-radius: 5px;
+}
+
+#previousbutton {
+  position: absolute;
+  left: -20px;
+}
+
+#nextbutton {
+  position: absolute;
+  right: -20px;
+}

@@ -1,0 +1,88 @@
+.card {
+  background-color: transparent;
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+.loader {
+  position: relative;
+  width: 800px;
+  /* Wide enough for long phrases */
+  height: 30px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  /* Space between "RE" and words */
+}
+
+.loader p {
+  margin: 0;
+  font-size: 24px;
+  font-weight: bold;
+  color: #303242;
+}
+
+.words {
+  position: relative;
+  flex: 1;
+  height: 100%;
+  overflow: hidden;
+}
+
+.word {
+  display: block;
+  font-size: 24px;
+  color: #956afa;
+  animation: spin 5s infinite ease-in-out;
+}
+
+@keyframes spin {
+  0% {
+    transform: translateY(0);
+  }
+
+  /* Show first word */
+  20% {
+    transform: translateY(0);
+  }
+
+  25% {
+    transform: translateY(-100%);
+  }
+
+  /* Second word */
+  45% {
+    transform: translateY(-100%);
+  }
+
+  50% {
+    transform: translateY(-200%);
+  }
+
+  /* Third word */
+  70% {
+    transform: translateY(-200%);
+  }
+
+  75% {
+    transform: translateY(-300%);
+  }
+
+  /* Fourth word */
+  95% {
+    transform: translateY(-300%);
+  }
+
+  100% {
+    transform: translateY(-400%);
+  }
+
+  /* Fifth word */
+}
+
+/* Remove overlay unless needed */
+.words::after {
+  display: none;
+  /* Hides covering layer */
+}

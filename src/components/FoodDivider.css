@@ -1,0 +1,58 @@
+.foodDivider-totalwrap {
+  display: flex;
+  flex-direction: column;
+  margin-top: 10px;
+  width: 95%;
+  position: relative;
+  justify-self: center;
+}
+
+.foodDivider-main {
+  display: flex;
+  width: 100%;
+  border-radius: 0 0 15px 15px;
+  box-shadow: 0 2px 1px 1px lightgrey;
+}
+
+.foodDivider-image {
+  display: flex;
+  height: 120px;
+  width: 120px;
+  object-fit: cover;
+  border-radius: 0 0 0 15px;
+}
+
+.foodDivider-contentsection {
+  width: 100%;
+}
+
+.foodDivider-headersection,
+.foodDivider-descsection {
+  margin-left: 5px;
+  line-height: 1.3;
+}
+
+.foodDivider-headersection {
+  margin-bottom: 5px;
+  font-size: 24px;
+  font-weight: bolder;
+  overflow-x: hidden;
+  height: 1.5em;
+}
+
+.foodDivider-descsection {
+  margin-bottom: 0;
+}
+
+.toggle-fav {
+  align-content: center;
+  width: 24px;
+  height: 24px;
+  position: absolute;
+  right: 0;
+  padding: 2px;
+  margin: 5px;
+  border-radius: 5px;
+  background-color: white;
+  z-index: 1;
+}
